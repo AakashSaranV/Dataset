@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['car', 'green_light', 'motobike', 'red_light', 'stop_line', 'yellow_light']
+
+roboflow:
+  workspace: datasetredlightviolation
+  project: red-light-violation-detect
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/datasetredlightviolation/red-light-violation-detect/dataset/6
